@@ -1,3 +1,5 @@
+* Daniel Reales
+* Sebastián Gaona
 ## Sección 1: Entendimiento del negocio y enfoque analítico
 | Campo | Respuesta |
 |-------|-----------|
@@ -6,3 +8,4 @@
 | Organización y rol dentro de ella que se beneficia con la oportunidad definida | La organización beneficiada es el Fondo de Poblaciones de las Naciones Unidas (UNFPA), junto con las entidades públicas y de desarrollo que colaboran con el análisis de participación ciudadana. Se beneficiarán principalmente los analistas de datos, investigadores sociales y responsables de políticas públicas, al automatizar el análisis y poder enfocar sus esfuerzos en la toma de decisiones. |
 | Impacto que puede tener en Colombia este proyecto | Este proyecto puede tener un impacto significativo en Colombia al mejorar la capacidad de las entidades públicas para entender las opiniones de los ciudadanos y alinearlas con los ODS 3, 4 y 5. Esto permitirá un análisis más eficiente y datos más precisos para diseñar políticas públicas y estrategias de intervención, mejorando áreas clave como salud, educación y equidad de género en el país. |
 | Enfoque analítico. Descripción de la categoría de análisis (descriptivo, predictivo, etc.), tipo y tarea de aprendizaje, técnicas y algoritmos propuestos | El enfoque analítico es predictivo, utilizando técnicas de clasificación supervisada para mapear opiniones ciudadanas a los ODS 3, 4 y 5. La tarea de aprendizaje es la clasificación de texto, y se propone utilizar los siguientes algoritmos debido a la naturaleza balanceada de las categorías: Multinomial Naive Bayes (MNB), Complement Naive Bayes (CNB), Support Vector Classifier (SVC), Random Forest (RF), Gradient Boosting (GB), y Logistic Regression (LR). Estos modelos permiten manejar datos textuales y realizar una clasificación precisa de opiniones. |
+## Sección 2 y 3: Entendimiento y preparación de los datos - Modelado y evaluación
