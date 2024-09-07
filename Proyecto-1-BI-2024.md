@@ -1,4 +1,3 @@
-* Daniel Reales
 * Sebastián Gaona
 ## Sección 1: Entendimiento del negocio y enfoque analítico
 | Campo | Respuesta |
