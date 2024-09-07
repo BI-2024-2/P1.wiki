@@ -11,7 +11,7 @@
 ## Sección 2 3 4: Entendimiento y preparación de los datos - Modelado y evaluación - Análisis de Resultados
 En el informe:
 [ProyectoBIFinal.ipynb](https://github.com/BI-2024-2/P1/blob/main/ProyectoBIFinal.ipynb)
-## Sección 5:
+## Sección 5: Mapa de actores relacionado con el producto de datos creado
 | **Rol dentro de la organización**       | **Tipo de actor** | **Beneficio**                                                                                  | **Riesgo**                                                                                                      |
 |----------------------------------------|------------------|------------------------------------------------------------------------------------------------|----------------------------------------------------------------------------------------------------------------|
 | Dirección de Planificación y Desarrollo | Usuario-cliente   | El modelo analítico apoya la toma de decisiones estratégicas al asignar automáticamente opiniones a los ODS. | Si el modelo clasifica erróneamente, podría distorsionar la priorización de iniciativas dentro de la organización. |
