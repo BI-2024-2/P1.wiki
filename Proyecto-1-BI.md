@@ -1,2 +1,0 @@
-Daniel Reales-
-Sebastian Gaona
