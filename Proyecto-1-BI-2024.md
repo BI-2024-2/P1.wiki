@@ -18,4 +18,4 @@ En el informe:
 | Financiadores Internacionales (UNFPA)  | Financiador       | Permite la optimización de recursos y una mejor evaluación de resultados, alineando esfuerzos con los ODS.   | Si el modelo no tiene buen rendimiento, la inversión podría no generar el impacto esperado en términos de objetivos globales. |
 | Departamento de Tecnología             | Proveedor         | Garantiza que el sistema de clasificación cumpla con estándares de calidad y seguridad, integrando el modelo en las plataformas existentes. | El mal manejo de los datos podría comprometer la privacidad de la información proporcionada por los ciudadanos.    |
 | Ciudadanos                             | Beneficiados      | Las opiniones son analizadas de manera eficiente y utilizadas para mejorar las políticas públicas y el desarrollo social. | Si el modelo falla, las opiniones podrían no reflejarse en decisiones políticas, lo que reduce la confianza ciudadana. |
-
+## Sección 6: Trabajo en equipo
